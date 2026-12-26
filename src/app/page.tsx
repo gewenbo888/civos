@@ -139,12 +139,12 @@ export default function Hub() {
           </h2>
           <p className="font-body text-sm md:text-base text-[var(--ink-soft)] max-w-3xl leading-relaxed mb-8">
             {lang === "zh"
-              ? "每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,663（¥11,900+）和大量试错时间。耗时 29 天实测 79 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 77 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。"
-              : "Renting fragmented SaaS & AI APIs drains $1,663+ and 20 hours every week. After 29 days auditing 79 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 77 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut."}
+              ? "每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,739（¥12,400+）和大量试错时间。耗时 29 天实测 83 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 81 套自托管源码包整合成 $59 合辑（立省 $1,680），所以你能一次性自建并实现 0% 平台抽成。"
+              : "Renting fragmented SaaS & AI APIs drains $1,739+ and 20 hours every week. After 29 days auditing 83 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 81 self-hosted Node/CLI kits into one $59 bundle (save $1,680)—so your margin stays yours with 0% platform cut."}
           </p>
           <div className="grid md:grid-cols-2 gap-px bg-[var(--rule)] border border-[var(--rule)]">
             <a
-              href="https://psyverse.fun/pay?src=civos"
+              href="https://psyverse.fun/pay?src=civos&sku=master"
               target="_blank"
               rel="noopener noreferrer"
               className="group bg-[var(--bg)] hover:bg-[var(--bg-alt)] p-7 transition-colors block"
@@ -165,28 +165,31 @@ export default function Hub() {
               </div>
             </a>
             <a
-              href="https://sovereign-ai.psyverse.fun/?src=civos"
+              href="https://psyverse.fun/pay?src=civos&sku=sovereign-ai#arsenal"
               target="_blank"
               rel="noopener noreferrer"
               className="group bg-[var(--bg)] hover:bg-[var(--bg-alt)] p-7 transition-colors block"
             >
               <div className="font-mono text-[10px] uppercase tracking-[0.2em] text-[var(--accent-2)] mb-2">
-                {lang === "zh" ? "生产套件 · $59 打包（原价 $1,663）" : "PRODUCTION BUNDLE · $59 VS $1,663"}
+                {lang === "zh" ? "生产套件 · $59 打包（原价 $1,739）" : "PRODUCTION BUNDLE · $59 VS $1,739"}
               </div>
               <h3 className="font-display text-2xl mb-2 group-hover:text-[var(--accent-2)] transition-colors">
-                {lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）" : "Sovereign AI Hub (79 Tools · 77 Kits)"}
+                {lang === "zh" ? "Sovereign AI Hub（83 工具 · 81 源码包）" : "Sovereign AI Hub (83 Tools · 81 Kits)"}
               </h3>
               <p className="font-body text-sm text-[var(--ink-soft)] leading-relaxed">
                 {lang === "zh"
-                  ? "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。"
-                  : "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification."}
+                  ? "83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。"
+                  : "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification."}
               </p>
               <div className="mt-4 font-mono text-xs text-[var(--accent-2)]">
-                {lang === "zh" ? "进入 Sovereign AI Hub →" : "Open Sovereign AI Hub →"}
+                {lang === "zh" ? "直达 $59 打包结账（立省 $1,680）→" : "Checkout 81 Kits ($59, Save $1,680) →"}
               </div>
             </a>
           </div>
           <div className="mt-6 flex flex-wrap gap-6 font-mono text-xs text-[var(--ink-soft)]">
+            <a href="https://sovereign-ai.psyverse.fun/?src=civos" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)]">
+              {lang === "zh" ? "83 款在线 MCP/x402 工具 ↗" : "83 Live MCP/x402 Tools ↗"}
+            </a>
             <a href="https://ai-for-money.psyverse.fun/?src=civos" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--accent)]">
               {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
             </a>

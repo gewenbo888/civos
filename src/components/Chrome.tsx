@@ -104,6 +104,9 @@ export default function Chrome({ children }: { children: React.ReactNode }) {
           </div>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             <a href="/about" className="hover:text-[var(--accent)]">{lang === "zh" ? "关于" : "About"}</a>
+            <a href="https://psyverse.fun/pay?src=civos&sku=master" target="_blank" rel="noreferrer" className="hover:text-[var(--accent)]">{lang === "zh" ? "《现实主权》$29/$49" : "Reality OS $29/$49"}</a>
+            <a href="https://psyverse.fun/pay?src=civos&sku=sovereign-ai#arsenal" target="_blank" rel="noreferrer" className="hover:text-[var(--accent)]">{lang === "zh" ? "83 工具 · 81 件套 ($59)" : "83 Tools · 81 Kits ($59)"}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=civos" target="_blank" rel="noreferrer" className="hover:text-[var(--accent)]">sovereign-ai</a>
             <a href="https://psyverse.fun" target="_blank" rel="noreferrer" className="hover:text-[var(--accent)]">psyverse.fun</a>
           </div>
         </div>
